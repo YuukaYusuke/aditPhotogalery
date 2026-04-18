@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style/galery.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="upload/images/logo2.png" alt="Adit PhotoGallery Logo" />
+      </div>      
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="gallery-section">
+    <h1>Gallery</h1>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="upload/images/gambar.jpeg" alt="Photo 1" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/gambar1.jpeg" alt="Photo 2" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/gambar2.jpeg" alt="Photo 3" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/Frame 6.png" alt="Photo 4" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/Frame 7.png" alt="Photo 5" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/Frame 8.png" alt="Photo 6" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/1.JPG" alt="Photo 7" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/2.JPG" alt="Photo 8" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/3.JPG" alt="Photo 9" onclick="openModal(this)">
+      </div>
+      <div class="gallery-item">
+        <img src="upload/images/gambar3.jpeg" alt="Photo 10" onclick="openModal(this)">
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="imageModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalImage">
+  </div>
+
+  <footer>
+    <p>&copy; 2025 PhotoGallery. All rights reserved.</p>
+  </footer>
+
+  <script src="js/galery.js"></script>
+</body>
+</html>
